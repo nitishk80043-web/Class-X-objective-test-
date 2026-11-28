@@ -1,0 +1,6 @@
+{
+  "name": "BSEB 10 Objective Master",
+  "description": "Bihar Board Class 10 Matric 2027 Objective Questions, Practice Tests, Mock Exams, PYQs, and Progress Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
