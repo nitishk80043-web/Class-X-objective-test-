@@ -1,0 +1,36 @@
+SUBJECT|math|Mathematics|गणित|Real Numbers, Algebra, Geometry, Trigonometry & Statistics|वास्तविक संख्याएँ, बीजगणित, ज्यामिति, त्रिकोणमिति एवं सांख्यिकी|math|0xFF1565C0|1
+SUBJECT|science|Science|विज्ञान|Physics, Chemistry & Biology (BSEB NCERT)|भौतिकी, रसायनशास्त्र एवं जीवविज्ञान (BSEB NCERT)|science|0xFF0277BD|2
+SUBJECT|sst|Social Science|सामाजिक विज्ञान|History, Geography, Civics, Economics & Disaster Mgmt|इतिहास, भूगोल, नागरिक शास्त्र, अर्थशास्त्र एवं आपदा प्रबंधन|sst|0xFF00838F|3
+SUBJECT|hindi|Hindi|हिन्दी|गोधूलि भाग-2, वर्णिका भाग-2 एवं हिन्दी व्याकरण|गोधूलि भाग-2, वर्णिका भाग-2 एवं हिन्दी व्याकरण|hindi|0xFF283593|4
+SUBJECT|english|English|अंग्रेजी|Panorama Part-II, Reader & English Grammar|पैनोरमा भाग-2, रीडर एवं अंग्रेजी व्याकरण|english|0xFF1976D2|5
+SUBJECT|sanskrit|Sanskrit|संस्कृत|पीयूषम् भाग-2 एवं संस्कृत व्याकरण|पीयूषम् भाग-2 एवं संस्कृत व्याकरण|sanskrit|0xFF0D47A1|6
+CHAPTER|math_1|math|1|Real Numbers & Polynomials|वास्तविक संख्याएँ एवं बहुपद
+CHAPTER|math_2|math|2|Linear & Quadratic Equations|रैखिक एवं द्विघात समीकरण
+CHAPTER|math_3|math|3|Arithmetic Progressions & Coordinate Geometry|समांतर श्रेढ़ी एवं निर्देशांक ज्यामिति
+CHAPTER|math_4|math|4|Triangles, Circles & Trigonometry|त्रिभुज, वृत्त एवं त्रिकोणमिति
+CHAPTER|math_5|math|5|Mensuration, Statistics & Probability|क्षेत्रमिति, सांख्यिकी एवं प्रायिकता
+CHAPTER|sci_1|science|1|Chemical Reactions, Acids, Bases & Salts|रासायनिक अभिक्रियाएँ, अम्ल, क्षारक एवं लवण
+CHAPTER|sci_2|science|2|Metals, Non-Metals, Carbon & Periodic Table|धातु, अधातु, कार्बन एवं आवर्त वर्गीकरण
+CHAPTER|sci_3|science|3|Life Processes & Control-Coordination|जैव प्रक्रम तथा नियंत्रण एवं समन्वय
+CHAPTER|sci_4|science|4|Reproduction, Heredity & Environment|जीव जनन, आनुवंशिकता एवं हमारा पर्यावरण
+CHAPTER|sci_5|science|5|Light, Human Eye, Electricity & Magnetism|प्रकाश, मानव नेत्र, विद्युत एवं चुंबकीय प्रभाव
+CHAPTER|sst_1|sst|1|History: Nationalism in Europe & India|इतिहास: यूरोप एवं भारत में राष्ट्रवाद
+CHAPTER|sst_2|sst|2|History: Socialism, Trade & Print Culture|इतिहास: समाजवाद, व्यापार एवं मुद्रण संस्कृति
+CHAPTER|sst_3|sst|3|Geography & Disaster Management|भूगोल एवं आपदा प्रबंधन (भारत व बिहार)
+CHAPTER|sst_4|sst|4|Political Science: Democracy & Federalism|राजनीति विज्ञान: लोकतंत्र एवं संघवाद
+CHAPTER|sst_5|sst|5|Economics: Development, Money & Globalization|अर्थशास्त्र: विकास, मुद्रा एवं वैश्वीकरण
+CHAPTER|hin_1|hindi|1|Godhuli Part-2: Prose Section (गद्य खंड)|गोधूलि भाग-2: गद्य खंड
+CHAPTER|hin_2|hindi|2|Godhuli Part-2: Poetry Section (काव्य खंड)|गोधूलि भाग-2: काव्य खंड
+CHAPTER|hin_3|hindi|3|Varnika Part-2: Supplementary Stories|वर्णिका भाग-2: पूरक पाठ
+CHAPTER|hin_4|hindi|4|Hindi Grammar: Sandhi, Samas & Affixes|हिन्दी व्याकरण: संधि, समास, उपसर्ग व प्रत्यय
+CHAPTER|hin_5|hindi|5|Hindi Grammar: Karak, Idioms & Vocabulary|हिन्दी व्याकरण: कारक, मुहावरे, विलोम व पर्यायवाची
+CHAPTER|eng_1|english|1|Panorama Part-II: Prose Lessons|पैनोरमा भाग-2: गद्य पाठ (Prose)
+CHAPTER|eng_2|english|2|Panorama Part-II: Poetry Lessons|पैनोरमा भाग-2: काव्य पाठ (Poetry)
+CHAPTER|eng_3|english|3|Panorama Supplementary Reader|पैनोरमा पूरक पुस्तक (Reader)
+CHAPTER|eng_4|english|4|English Grammar: Tense, Voice & Narration|अंग्रेजी व्याकरण: Tense, Voice एवं Narration
+CHAPTER|eng_5|english|5|English Grammar: Prepositions, Modals & Vocab|अंग्रेजी व्याकरण: Prepositions, Modals एवं शब्द ज्ञान
+CHAPTER|san_1|sanskrit|1|Piyusham Part-2: Chapters 1 to 7|पीयूषम् भाग-2: मङ्गलम् से नीतिश्लोकाः तक
+CHAPTER|san_2|sanskrit|2|Piyusham Part-2: Chapters 8 to 14|पीयूषम् भाग-2: कर्मवीर कथा से शास्त्रकाराः तक
+CHAPTER|san_3|sanskrit|3|Sanskrit Grammar: Sandhi & Samas|संस्कृत व्याकरण: सन्धि एवं समास
+CHAPTER|san_4|sanskrit|4|Sanskrit Grammar: Karak, Upsarg & Pratyaya|संस्कृत व्याकरण: कारक, उपसर्ग एवं प्रत्यय
+CHAPTER|san_5|sanskrit|5|Sanskrit Grammar: Shabd Roop & Dhatu Roop|संस्कृत व्याकरण: शब्द रूप, धातु रूप एवं लकार
